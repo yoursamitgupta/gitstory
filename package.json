@@ -1,0 +1,33 @@
+{
+  "name": "git-narrate",
+  "version": "1.0.0",
+  "description": "Git extension that converts staged diffs into architectural summaries, component interaction maps, and visual Mermaid diagrams for GitHub Pull Requests.",
+  "main": "src/index.js",
+  "bin": {
+    "git-narrate": "bin/git-narrate.js"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/**/*.test.js",
+    "start": "node bin/git-narrate.js"
+  },
+  "keywords": [
+    "git",
+    "pull-request",
+    "mermaid",
+    "code-review",
+    "diff",
+    "architecture",
+    "github"
+  ],
+  "author": "Amit Gupta <32707843+yoursamitgupta@users.noreply.github.com> (https://github.com/yoursamitgupta)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yoursamitgupta/git-narrate.git"
+  },
+  "homepage": "https://github.com/yoursamitgupta/git-narrate#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
