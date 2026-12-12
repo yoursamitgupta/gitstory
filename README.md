@@ -1,4 +1,4 @@
-# git-narrate
+# GitStory (`gitstory`)
 
 Automated architectural summaries and visual Mermaid sequence/flowchart diagrams for Git pull requests.
 
@@ -6,10 +6,10 @@ Automated architectural summaries and visual Mermaid sequence/flowchart diagrams
 
 ```bash
 # Analyze currently staged changes
-npx git-narrate
+npx gitstory
 
 # Analyze the most recent commit and save to PR description file
-npx git-narrate --head -o PR_DESCRIPTION.md
+npx gitstory --head -o PR_DESCRIPTION.md
 ```
 
 ## Features

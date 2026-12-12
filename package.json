@@ -1,9 +1,10 @@
 {
-  "name": "git-narrate",
+  "name": "gitstory",
   "version": "1.0.0",
-  "description": "Git extension that converts staged diffs into architectural summaries, component interaction maps, and visual Mermaid diagrams for GitHub Pull Requests.",
+  "description": "GitStory — Git extension that converts staged diffs into architectural summaries, component interaction maps, and visual Mermaid diagrams for GitHub Pull Requests.",
   "main": "src/index.js",
   "bin": {
+    "gitstory": "bin/git-narrate.js",
     "git-narrate": "bin/git-narrate.js"
   },
   "type": "module",
@@ -24,9 +25,9 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yoursamitgupta/git-narrate.git"
+    "url": "git+https://github.com/yoursamitgupta/gitstory.git"
   },
-  "homepage": "https://github.com/yoursamitgupta/git-narrate#readme",
+  "homepage": "https://github.com/yoursamitgupta/gitstory#readme",
   "engines": {
     "node": ">=18.0.0"
   }
