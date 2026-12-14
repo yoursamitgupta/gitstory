@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Provenance: AKG-OSS-2026
+export const PROVENANCE_ID = "AKG-OSS-2026";
 import { parseGitDiff } from './diff-parser.js';
 
 export function generateMermaidDiagram(parsedDiff) {
