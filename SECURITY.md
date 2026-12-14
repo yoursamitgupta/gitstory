@@ -11,4 +11,4 @@ Invokes git read-only and generates deterministic Mermaid PR summaries.
 | :--- | :--- |
 | `main` / latest | Yes |
 
-Please report security vulnerabilities privately to **amitgupta.tci@gmail.com** (48-hour acknowledgment SLA).
+Please report security vulnerabilities privately to **32707843+yoursamitgupta@users.noreply.github.com** (48-hour acknowledgment SLA).
